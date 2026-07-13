@@ -1,0 +1,12 @@
+{
+  "name": "base-agent-starter",
+  "version": "0.0.1",
+  "description": "Batteries-included starter for an autonomous AI agent on Base — x402 payments, ERC-8004 identity, and Basenames.",
+  "type": "module",
+  "license": "MIT",
+  "author": "tomiin",
+  "keywords": ["base", "x402", "onchain", "ai-agents", "web3"],
+  "scripts": {
+    "dev": "echo \"base-agent-starter — early design, see README.md\""
+  }
+}
